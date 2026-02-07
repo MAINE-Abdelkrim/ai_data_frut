@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Quality AI - Detection System</title>
+    <meta name="description" content="AI-powered fruit and vegetable quality detection system using deep learning">
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">🍎</div>
+                <h1>Fruit Quality AI</h1>
+            </div>
+            <p class="subtitle">AI-Powered Quality Detection System</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📸</div>
+                    <h2>Upload Image</h2>
+                    <p>Drag & drop an image or click to browse</p>
+                    <p class="file-info">Supports: JPG, PNG, GIF, BMP (Max 10MB)</p>
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                    <button class="browse-btn" id="browseBtn">Browse Files</button>
+                </div>
+
+                <!-- Image Preview -->
+                <div class="preview-section" id="previewSection" style="display: none;">
+                    <div class="preview-header">
+                        <h3>Selected Image</h3>
+                        <button class="clear-btn" id="clearBtn">✕ Clear</button>
+                    </div>
+                    <div class="image-preview">
+                        <img id="previewImage" src="" alt="Preview">
+                    </div>
+                    <button class="analyze-btn" id="analyzeBtn">
+                        <span class="btn-text">Analyze Quality</span>
+                        <span class="btn-loader" style="display: none;">
+                            <span class="spinner"></span>
+                            Analyzing...
+                        </span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-header">
+                    <h2>Analysis Results</h2>
+                    <div class="status-badge" id="statusBadge"></div>
+                </div>
+
+                <div class="results-content">
+                    <!-- Main Prediction -->
+                    <div class="prediction-card">
+                        <div class="prediction-label">Detected Class</div>
+                        <div class="prediction-value" id="predictedClass">-</div>
+                        <div class="confidence-container">
+                            <div class="confidence-label">Confidence</div>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill" id="confidenceFill"></div>
+                            </div>
+                            <div class="confidence-value" id="confidenceValue">0%</div>
+                        </div>
+                    </div>
+
+                    <!-- All Probabilities -->
+                    <div class="probabilities-card">
+                        <h3>All Class Probabilities</h3>
+                        <div class="probabilities-list" id="probabilitiesList">
+                            <!-- Dynamically populated -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Info Section -->
+            <section class="info-section">
+                <div class="info-card">
+                    <div class="info-icon">🤖</div>
+                    <h3>AI-Powered</h3>
+                    <p>Using MobileNetV2 deep learning architecture</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⚡</div>
+                    <h3>Fast Detection</h3>
+                    <p>Get results in seconds with high accuracy</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🎯</div>
+                    <h3>Precise Analysis</h3>
+                    <p>Trained on thousands of fruit images</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Fruit Quality AI Detection System | Built with TensorFlow & FastAPI</p>
+        </footer>
+    </div>
+
+    <!-- Error Toast -->
+    <div class="toast" id="errorToast">
+        <span class="toast-icon">⚠️</span>
+        <span class="toast-message" id="toastMessage"></span>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

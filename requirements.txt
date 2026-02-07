@@ -1,0 +1,12 @@
+keras
+jax[cpu]
+tf-keras
+matplotlib
+Pillow
+fastapi
+uvicorn
+python-multipart
+scikit-learn
+pytest
+requests
+numpy

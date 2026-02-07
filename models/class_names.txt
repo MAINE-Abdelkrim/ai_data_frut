@@ -1,0 +1,10 @@
+Apple__Healthy
+Apple__Rotten
+Banana__Healthy
+Banana__Rotten
+Bellpepper__Healthy
+Bellpepper__Rotten
+Carrot__Healthy
+Carrot__Rotten
+Cucumber__Healthy
+Cucumber__Rotten
